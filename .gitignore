@@ -1,0 +1,52 @@
+# Universal & OS / Editor Exclusions
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+* copy.php
+
+# Security, Credentials & Environment-Specific Configuration
+.env
+.env.*
+!.env.example
+vendor/simplerisk/csrf-magic/csrf-secret.php
+reset_admin_password.php
+*.pem
+*.key
+*.p12
+*.pfx
+!vendor/composer/ca-bundle/res/cacert.pem
+
+# Dependencies (Option V3 Hybrid)
+vendor/
+vrm/pdf/vendor/
+
+# Runtime Logs, Cache & Temporary / Staging Artifacts
+*.log
+logs/
+storage/logs/
+cache/
+tmp/
+!tmp/import_staging/.htaccess
+
+# Database Backups, RBAC Dumps & Operational Exports
+Admin_User_*_export.csv
+database/backup_*.sql
+rbac_backup/
+scripts/output/*
+!scripts/output/.gitkeep
+*.sql.gz
+*.dump
+*.bak
+
+# Internal Agent Skills & Private Audit / Go-Live Evidence
+.skills/
+docs/go-live-closure/
+docs/audit/
+docs/audits/
+docs/implementation-plans/
+reports/legacy_control_management_*/
+reports/control_management_governance_integration/
+reports/legacy_control_performance_*/
+storage/report/

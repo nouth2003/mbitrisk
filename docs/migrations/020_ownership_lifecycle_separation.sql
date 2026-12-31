@@ -1,0 +1,2 @@
+-- Ownership lifecycle separation: current vs target mitigation owners/teams
+-- Applied idempotently via upgrade.php (upgrade_from_20260706001).

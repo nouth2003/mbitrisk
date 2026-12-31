@@ -1,0 +1,19 @@
+<?php
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+require_once realpath(__DIR__ . '/../../includes/ai_risk_treatment_simulation.php');
+
+if (!function_exists('api_v2_is_authenticated') || !api_v2_is_authenticated()) {
+    http_response_code(401);
+    header('Content-Type: application/json; charset=UTF-8');
+    echo json_encode([
+        'success' => false,
+        'status' => 'error',
+        'message' => 'Authentication required',
+    ]);
+    exit;
+}
+
+api_v2_ai_risk_treatment_simulate_compare();

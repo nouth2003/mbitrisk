@@ -1,0 +1,6 @@
+-- =============================================================================
+-- Migration 145 Rollback — Control Family <-> Control Measures M:N Map
+-- Drops only cm_control_family_framework_map. Zero impact on framework_controls or cm_control_families.
+-- =============================================================================
+
+DROP TABLE IF EXISTS `cm_control_family_framework_map`;

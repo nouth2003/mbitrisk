@@ -1,0 +1,2 @@
+-- CE Control Library: metadata-first schema (no CE scoring columns).
+-- Applied via ce_control_library_migrate_schema_if_needed() in PHP for idempotent upgrades.

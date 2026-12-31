@@ -1,0 +1,3 @@
+-- CE qualitative levels: optional ce_level_l / ce_level_i (1-5) alongside effectiveness fractions.
+-- effectiveness_likelihood / effectiveness_impact remain PRIMARY (ce_percent 0-1).
+-- Apply via admin upgrade (upgrade_from_20260603001) or run statements manually if needed.

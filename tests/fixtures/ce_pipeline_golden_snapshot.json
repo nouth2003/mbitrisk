@@ -1,0 +1,61 @@
+{
+    "ce_pipeline_version": "phase4_unified",
+    "ce_pipeline_mode": "phase4_unified",
+    "aggregation_method": "multiplicative_independent",
+    "CE_L_current": 0.4445,
+    "CE_I_current": 0.2473,
+    "CE_L_target": 0.6599,
+    "CE_I_target": 0.5296,
+    "meta_uses_de": false,
+    "explanation_current": [
+        {
+            "control_id": 10,
+            "effectiveness": 0.35,
+            "contribution": 0.3378,
+            "delta_contribution": 0.0,
+            "stage": "current",
+            "reason_code": "high_impact",
+            "rank": 1
+        },
+        {
+            "control_id": 11,
+            "effectiveness": 0.1454,
+            "contribution": 0.1067,
+            "delta_contribution": 0.0,
+            "stage": "current",
+            "reason_code": "low_effectiveness",
+            "rank": 2
+        }
+    ],
+    "explanation_target": [
+        {
+            "control_id": 20,
+            "effectiveness": 0.2496,
+            "contribution": 0.194,
+            "delta_contribution": 0.194,
+            "stage": "target",
+            "reason_code": "missing_control",
+            "rank": 1
+        },
+        {
+            "control_id": 10,
+            "effectiveness": 0.49,
+            "contribution": 0.447,
+            "delta_contribution": 0.1092,
+            "stage": "target",
+            "reason_code": "improvement",
+            "rank": 2
+        },
+        {
+            "control_id": 11,
+            "effectiveness": 0.1112,
+            "contribution": 0.0582,
+            "delta_contribution": -0.0485,
+            "stage": "target",
+            "reason_code": "low_effectiveness",
+            "rank": 3
+        }
+    ],
+    "ce_pipeline_hash_current": "6defb427826bc80d",
+    "ce_pipeline_hash_target": "824c163511d17e42"
+}

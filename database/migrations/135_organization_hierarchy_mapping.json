@@ -1,0 +1,119 @@
+{
+  "manifest_version": 1,
+  "environment": "local-test",
+  "description": "Local MBITRisk organizational mapping. Production must use a reviewed, environment-specific manifest with matching IDs, names and prefixes.",
+  "units": [
+    {
+      "id": 1,
+      "name": "Trung tâm Quản trị CNTT - Khối CNTT",
+      "prefix": "TTQTCNTT",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 2,
+      "name": "Trung tâm An toàn thông tin - Khối CNTT",
+      "prefix": "TTATTT",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 3,
+      "name": "Trung tâm VHDVCN - Khối CNTT",
+      "prefix": "TTVHDVCN",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 4,
+      "name": "Trung tâm Công nghệ số - Khối CNTT",
+      "prefix": "TTCNS",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 6,
+      "name": "Trung tâm Công nghệ nền tảng - Khối CNTT",
+      "prefix": "TTCNNT",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 7,
+      "name": "Trung tâm AI - Khối CNTT",
+      "prefix": "TTAI",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 8,
+      "name": "Trung tâm BA - Khối CNTT",
+      "prefix": "TTBA",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 9,
+      "name": "Trung tâm Hạ tầng - Khối CNTT",
+      "prefix": "TTHT",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 10,
+      "name": "Trung tâm Đảm bảo chất lượng - Khối CNTT",
+      "prefix": "TTDBCL",
+      "unit_type": "CENTER",
+      "parent_center_id": 12
+    },
+    {
+      "id": 11,
+      "name": "Khối Dữ liệu",
+      "prefix": "KDL",
+      "unit_type": "BLOCK",
+      "parent_center_id": null
+    },
+    {
+      "id": 12,
+      "name": "Khối CNTT",
+      "prefix": "CNTT",
+      "unit_type": "BLOCK",
+      "parent_center_id": null
+    },
+    {
+      "id": 19,
+      "name": "Trung tâm Công nghệ dữ liệu - Khối Dữ liệu",
+      "prefix": "TTCNDL",
+      "unit_type": "CENTER",
+      "parent_center_id": 11
+    },
+    {
+      "id": 20,
+      "name": "Trung tâm Mô hình kinh doanh - Khối Dữ liệu",
+      "prefix": "TTMHDK",
+      "unit_type": "CENTER",
+      "parent_center_id": 11
+    },
+    {
+      "id": 21,
+      "name": "Trung tâm Phân tích kinh doanh - Khối Dữ liệu",
+      "prefix": "TTPTKD",
+      "unit_type": "CENTER",
+      "parent_center_id": 11
+    },
+    {
+      "id": 22,
+      "name": "Trung tâm Quản trị dữ liệu - Khối Dữ liệu",
+      "prefix": "TTQTDL",
+      "unit_type": "CENTER",
+      "parent_center_id": 11
+    },
+    {
+      "id": 23,
+      "name": "Trung tâm Thanh toán và tài trợ thương mại - Khối Vận hành",
+      "prefix": "KVH",
+      "unit_type": "CENTER",
+      "parent_center_id": null
+    }
+  ]
+}

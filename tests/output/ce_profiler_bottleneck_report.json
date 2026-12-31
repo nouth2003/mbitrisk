@@ -1,0 +1,982 @@
+{
+    "risk_id": 2905,
+    "ce_control_rows": 4,
+    "settings": {
+        "ce_profiler_enabled": "1",
+        "ce_event_pipeline_mode": "hybrid"
+    },
+    "rows": [
+        {
+            "scenario": "edit_target",
+            "request_id": "ceprof_6a2ae25533c6c2.05654293",
+            "total_ms": 142.24,
+            "db_count": 48,
+            "get_risk_scores": 0,
+            "simulate": 0,
+            "proposal": 0,
+            "enrich": 0,
+            "analysis": 0,
+            "p7_context": 0,
+            "portfolio_row": 0,
+            "incremental": 0,
+            "get_risk_scores_calls": 0,
+            "top_slowest": [],
+            "db_hotspots": [
+                {
+                    "query": "select:risk_scoring",
+                    "count": 3,
+                    "total_ms": 3.02
+                },
+                {
+                    "query": "select:settings",
+                    "count": 3,
+                    "total_ms": 2.8
+                },
+                {
+                    "query": "select:mitigations",
+                    "count": 1,
+                    "total_ms": 1.94
+                },
+                {
+                    "query": "select:framework_controls",
+                    "count": 1,
+                    "total_ms": 1.13
+                },
+                {
+                    "query": "select:role_scopes",
+                    "count": 3,
+                    "total_ms": 1.13
+                },
+                {
+                    "query": "select:frameworks",
+                    "count": 2,
+                    "total_ms": 1.12
+                },
+                {
+                    "query": "select:risk_catalog",
+                    "count": 1,
+                    "total_ms": 1.06
+                },
+                {
+                    "query": "select:mitigation_to_controls",
+                    "count": 1,
+                    "total_ms": 1.03
+                },
+                {
+                    "query": "select:user",
+                    "count": 3,
+                    "total_ms": 0.95
+                },
+                {
+                    "query": "select:mgmt_reviews",
+                    "count": 2,
+                    "total_ms": 0.8
+                },
+                {
+                    "query": "select:review_cycle_risks",
+                    "count": 2,
+                    "total_ms": 0.79
+                },
+                {
+                    "query": "select:likelihood",
+                    "count": 3,
+                    "total_ms": 0.78
+                },
+                {
+                    "query": "select:framework_control_mappings",
+                    "count": 1,
+                    "total_ms": 0.77
+                },
+                {
+                    "query": "select:impact",
+                    "count": 3,
+                    "total_ms": 0.74
+                },
+                {
+                    "query": "select:threat_catalog",
+                    "count": 1,
+                    "total_ms": 0.65
+                },
+                {
+                    "query": "select:assets",
+                    "count": 1,
+                    "total_ms": 0.6
+                },
+                {
+                    "query": "select:source",
+                    "count": 1,
+                    "total_ms": 0.59
+                },
+                {
+                    "query": "select:category",
+                    "count": 1,
+                    "total_ms": 0.53
+                },
+                {
+                    "query": "select:information_schema",
+                    "count": 2,
+                    "total_ms": 0.5
+                },
+                {
+                    "query": "select:review",
+                    "count": 1,
+                    "total_ms": 0.4
+                }
+            ],
+            "warnings": [
+                "deferral: get_risk_scores skipped 7\u00d7 (inactive tab panes)"
+            ],
+            "call_chain": [],
+            "notes": "",
+            "scenario_key": "A_edit_target",
+            "classifications": [],
+            "trace_file": "/tmp/ce_profiler/ceprof_6a2ae25533c6c2.05654293.json"
+        },
+        {
+            "scenario": "edit_mitigation",
+            "request_id": "ceprof_6a2ae255569de2.78540777",
+            "total_ms": 42.39,
+            "db_count": 41,
+            "get_risk_scores": 0,
+            "simulate": 0,
+            "proposal": 0,
+            "enrich": 0,
+            "analysis": 0,
+            "p7_context": 0,
+            "portfolio_row": 0,
+            "incremental": 0,
+            "get_risk_scores_calls": 0,
+            "top_slowest": [],
+            "db_hotspots": [
+                {
+                    "query": "select:user",
+                    "count": 4,
+                    "total_ms": 3.73
+                },
+                {
+                    "query": "select:risk_scoring",
+                    "count": 3,
+                    "total_ms": 3.68
+                },
+                {
+                    "query": "select:settings",
+                    "count": 3,
+                    "total_ms": 3.26
+                },
+                {
+                    "query": "select:mitigations",
+                    "count": 1,
+                    "total_ms": 2.58
+                },
+                {
+                    "query": "select:ce_effectiveness_audit_log",
+                    "count": 4,
+                    "total_ms": 1.76
+                },
+                {
+                    "query": "select:risk_control_effectiveness",
+                    "count": 1,
+                    "total_ms": 1.63
+                },
+                {
+                    "query": "select:planning_strategy",
+                    "count": 2,
+                    "total_ms": 1.44
+                },
+                {
+                    "query": "select:role_scopes",
+                    "count": 2,
+                    "total_ms": 1.25
+                },
+                {
+                    "query": "select:framework_controls",
+                    "count": 1,
+                    "total_ms": 1.17
+                },
+                {
+                    "query": "select:control_proposal_risk_map",
+                    "count": 1,
+                    "total_ms": 0.93
+                },
+                {
+                    "query": "select:mgmt_reviews",
+                    "count": 2,
+                    "total_ms": 0.79
+                },
+                {
+                    "query": "select:frameworks",
+                    "count": 2,
+                    "total_ms": 0.59
+                },
+                {
+                    "query": "select:files",
+                    "count": 1,
+                    "total_ms": 0.56
+                },
+                {
+                    "query": "select:control_actions",
+                    "count": 1,
+                    "total_ms": 0.53
+                },
+                {
+                    "query": "select:assets",
+                    "count": 1,
+                    "total_ms": 0.4
+                },
+                {
+                    "query": "select:mitigation_effort",
+                    "count": 1,
+                    "total_ms": 0.36
+                },
+                {
+                    "query": "select:risk_catalog",
+                    "count": 1,
+                    "total_ms": 0.33
+                },
+                {
+                    "query": "select:risk_levels",
+                    "count": 1,
+                    "total_ms": 0.3
+                },
+                {
+                    "query": "select:location",
+                    "count": 1,
+                    "total_ms": 0.27
+                },
+                {
+                    "query": "select:mitigation_to_controls",
+                    "count": 1,
+                    "total_ms": 0.23
+                }
+            ],
+            "warnings": [
+                "ARCHITECTURAL VIOLATION: ce_p7_load_risk_context in edit_mitigation",
+                "deferral: get_risk_scores skipped 17\u00d7 (inactive tab panes)"
+            ],
+            "call_chain": [],
+            "notes": "",
+            "scenario_key": "B_edit_mitigation",
+            "classifications": [
+                "Rule5: QUERY EXPLOSION / MISSING INDEX"
+            ],
+            "trace_file": "/tmp/ce_profiler/ceprof_6a2ae255569de2.78540777.json"
+        },
+        {
+            "scenario": "p7",
+            "request_id": "ceprof_6a2ae255610e42.19105633",
+            "total_ms": 121.96,
+            "db_count": 20,
+            "get_risk_scores": 114.19,
+            "simulate": 0,
+            "proposal": 0,
+            "enrich": 0,
+            "analysis": 0,
+            "p7_context": 121.17,
+            "portfolio_row": 0,
+            "incremental": 0.08,
+            "get_risk_scores_calls": 1,
+            "top_slowest": [
+                {
+                    "label": "ce_p7_load_risk_context",
+                    "duration_ms": 121.17,
+                    "max_ms": 121.17,
+                    "count": 1,
+                    "tag": "P7"
+                },
+                {
+                    "label": "get_risk_scores",
+                    "duration_ms": 114.19,
+                    "max_ms": 114.19,
+                    "count": 1,
+                    "tag": "CE_CORE"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "duration_ms": 0.4,
+                    "max_ms": 0.25,
+                    "count": 21,
+                    "tag": "DB"
+                },
+                {
+                    "label": "ce_compute_ce_incremental_detail",
+                    "duration_ms": 0.08,
+                    "max_ms": 0.05,
+                    "count": 2,
+                    "tag": "CE_CORE"
+                }
+            ],
+            "db_hotspots": [
+                {
+                    "query": "select:information_schema_columns",
+                    "count": 1,
+                    "total_ms": 101.83
+                },
+                {
+                    "query": "select:information_schema",
+                    "count": 1,
+                    "total_ms": 100.73
+                },
+                {
+                    "query": "select:mitigations",
+                    "count": 1,
+                    "total_ms": 4
+                },
+                {
+                    "query": "select:framework_controls",
+                    "count": 1,
+                    "total_ms": 1.7
+                },
+                {
+                    "query": "select:risk_scoring",
+                    "count": 2,
+                    "total_ms": 1.54
+                },
+                {
+                    "query": "select:settings",
+                    "count": 5,
+                    "total_ms": 1.34
+                },
+                {
+                    "query": "select:control_proposal_risk_map",
+                    "count": 1,
+                    "total_ms": 0.79
+                },
+                {
+                    "query": "select:risk_control_effectiveness",
+                    "count": 1,
+                    "total_ms": 0.62
+                },
+                {
+                    "query": "select:risk_ce_state_cache",
+                    "count": 1,
+                    "total_ms": 0.47
+                },
+                {
+                    "query": "select:mitigation_to_controls",
+                    "count": 1,
+                    "total_ms": 0.4
+                },
+                {
+                    "query": "select:frameworks",
+                    "count": 1,
+                    "total_ms": 0.37
+                },
+                {
+                    "query": "select:control_class",
+                    "count": 1,
+                    "total_ms": 0.3
+                },
+                {
+                    "query": "select:risks",
+                    "count": 1,
+                    "total_ms": 0.27
+                },
+                {
+                    "query": "select:framework_control_mappings",
+                    "count": 1,
+                    "total_ms": 0.24
+                },
+                {
+                    "query": "select:ce_control_library",
+                    "count": 1,
+                    "total_ms": 0.24
+                }
+            ],
+            "warnings": [
+                "CASCADE: field_exists_in_table called 6\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 7\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 8\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 9\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 10\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 11\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 12\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 13\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 14\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 15\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 16\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 17\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 18\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 19\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 20\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 21\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 22\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 23\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 24\u00d7 (threshold 5)",
+                "schema_cache: information_schema queried 2\u00d7 (expected \u22641) \u2014 check ce_schema_cache_enabled",
+                "deferral: get_risk_scores skipped 17\u00d7 (inactive tab panes)"
+            ],
+            "call_chain": [
+                {
+                    "label": "ce_p7_load_risk_context",
+                    "tag": "P7",
+                    "depth": 0,
+                    "duration_ms": 121.17,
+                    "parent": null
+                },
+                {
+                    "label": "get_risk_scores",
+                    "tag": "CE_CORE",
+                    "depth": 1,
+                    "duration_ms": 114.19,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.04,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "ce_compute_ce_incremental_detail",
+                    "tag": "CE_CORE",
+                    "depth": 1,
+                    "duration_ms": 0.05,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "ce_compute_ce_incremental_detail",
+                    "tag": "CE_CORE",
+                    "depth": 1,
+                    "duration_ms": 0.02,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.25,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.02,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_p7_load_risk_context#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_p7_load_risk_context#0"
+                }
+            ],
+            "notes": "",
+            "scenario_key": "C_p7_simulate",
+            "classifications": [
+                "Rule5: QUERY EXPLOSION / MISSING INDEX"
+            ],
+            "trace_file": "/tmp/ce_profiler/ceprof_6a2ae255610e42.19105633.json"
+        },
+        {
+            "scenario": "portfolio",
+            "request_id": "ceprof_6a2ae2557eeb80.18833907",
+            "total_ms": 116.1,
+            "db_count": 16,
+            "get_risk_scores": 0,
+            "simulate": 0,
+            "proposal": 0,
+            "enrich": 0,
+            "analysis": 0,
+            "p7_context": 0,
+            "portfolio_row": 115.8,
+            "incremental": 0,
+            "get_risk_scores_calls": 0,
+            "top_slowest": [
+                {
+                    "label": "ce_portfolio_api_build_risk_row",
+                    "duration_ms": 115.8,
+                    "max_ms": 115.8,
+                    "count": 1,
+                    "tag": "PORTFOLIO"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "duration_ms": 102.32,
+                    "max_ms": 102.25,
+                    "count": 18,
+                    "tag": "DB"
+                }
+            ],
+            "db_hotspots": [
+                {
+                    "query": "select:information_schema_columns",
+                    "count": 1,
+                    "total_ms": 102.21
+                },
+                {
+                    "query": "select:information_schema",
+                    "count": 1,
+                    "total_ms": 100.01
+                },
+                {
+                    "query": "select:mitigations",
+                    "count": 1,
+                    "total_ms": 2.69
+                },
+                {
+                    "query": "select:risk_scoring",
+                    "count": 2,
+                    "total_ms": 2.23
+                },
+                {
+                    "query": "select:framework_controls",
+                    "count": 1,
+                    "total_ms": 1.28
+                },
+                {
+                    "query": "select:risk_ce_state_cache",
+                    "count": 2,
+                    "total_ms": 1.07
+                },
+                {
+                    "query": "select:risk_control_effectiveness",
+                    "count": 1,
+                    "total_ms": 0.54
+                },
+                {
+                    "query": "select:user",
+                    "count": 1,
+                    "total_ms": 0.51
+                },
+                {
+                    "query": "select:planning_strategy",
+                    "count": 1,
+                    "total_ms": 0.5
+                },
+                {
+                    "query": "select:settings",
+                    "count": 1,
+                    "total_ms": 0.32
+                },
+                {
+                    "query": "select:frameworks",
+                    "count": 1,
+                    "total_ms": 0.31
+                },
+                {
+                    "query": "select:mitigation_to_controls",
+                    "count": 1,
+                    "total_ms": 0.31
+                },
+                {
+                    "query": "select:framework_control_mappings",
+                    "count": 1,
+                    "total_ms": 0.29
+                },
+                {
+                    "query": "select:mitigation_effort",
+                    "count": 1,
+                    "total_ms": 0.23
+                }
+            ],
+            "warnings": [
+                "CASCADE: field_exists_in_table called 6\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 7\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 8\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 9\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 10\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 11\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 12\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 13\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 14\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 15\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 16\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 17\u00d7 (threshold 5)",
+                "CASCADE: field_exists_in_table called 18\u00d7 (threshold 5)",
+                "schema_cache: information_schema queried 2\u00d7 (expected \u22641) \u2014 check ce_schema_cache_enabled",
+                "deferral: get_risk_scores skipped 17\u00d7 (inactive tab panes)"
+            ],
+            "call_chain": [
+                {
+                    "label": "ce_portfolio_api_build_risk_row",
+                    "tag": "PORTFOLIO",
+                    "depth": 0,
+                    "duration_ms": 115.8,
+                    "parent": null
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 102.25,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0.01,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                },
+                {
+                    "label": "field_exists_in_table",
+                    "tag": "DB",
+                    "depth": 1,
+                    "duration_ms": 0,
+                    "parent": "ce_portfolio_api_build_risk_row#0"
+                }
+            ],
+            "notes": "",
+            "scenario_key": "D_portfolio",
+            "classifications": [
+                "Rule5: QUERY EXPLOSION / MISSING INDEX"
+            ],
+            "trace_file": "/tmp/ce_profiler/ceprof_6a2ae2557eeb80.18833907.json"
+        },
+        {
+            "scenario": "edit_target",
+            "request_id": "ceprof_6a2ae2559b5825.75821098",
+            "total_ms": 31.71,
+            "db_count": 34,
+            "get_risk_scores": 0,
+            "simulate": 0,
+            "proposal": 0,
+            "enrich": 0,
+            "analysis": 0,
+            "p7_context": 0,
+            "portfolio_row": 0,
+            "incremental": 0,
+            "get_risk_scores_calls": 0,
+            "top_slowest": [],
+            "db_hotspots": [
+                {
+                    "query": "select:risk_scoring",
+                    "count": 3,
+                    "total_ms": 5.47
+                },
+                {
+                    "query": "select:settings",
+                    "count": 3,
+                    "total_ms": 3.69
+                },
+                {
+                    "query": "select:mitigations",
+                    "count": 1,
+                    "total_ms": 2.23
+                },
+                {
+                    "query": "select:framework_controls",
+                    "count": 1,
+                    "total_ms": 1.77
+                },
+                {
+                    "query": "select:review_cycle_risks",
+                    "count": 2,
+                    "total_ms": 1.2
+                },
+                {
+                    "query": "select:user",
+                    "count": 2,
+                    "total_ms": 1.18
+                },
+                {
+                    "query": "select:role_scopes",
+                    "count": 2,
+                    "total_ms": 0.82
+                },
+                {
+                    "query": "select:planning_strategy",
+                    "count": 1,
+                    "total_ms": 0.76
+                },
+                {
+                    "query": "select:frameworks",
+                    "count": 2,
+                    "total_ms": 0.69
+                },
+                {
+                    "query": "select:mgmt_reviews",
+                    "count": 2,
+                    "total_ms": 0.62
+                },
+                {
+                    "query": "select:mitigation_to_controls",
+                    "count": 1,
+                    "total_ms": 0.53
+                },
+                {
+                    "query": "select:ce_effectiveness_audit_log",
+                    "count": 1,
+                    "total_ms": 0.5
+                },
+                {
+                    "query": "select:risk_levels",
+                    "count": 1,
+                    "total_ms": 0.49
+                },
+                {
+                    "query": "select:assets",
+                    "count": 1,
+                    "total_ms": 0.4
+                },
+                {
+                    "query": "select:framework_control_mappings",
+                    "count": 1,
+                    "total_ms": 0.39
+                },
+                {
+                    "query": "select:risk_catalog",
+                    "count": 1,
+                    "total_ms": 0.37
+                },
+                {
+                    "query": "select:risk_control_effectiveness",
+                    "count": 1,
+                    "total_ms": 0.33
+                },
+                {
+                    "query": "select:category",
+                    "count": 1,
+                    "total_ms": 0.29
+                },
+                {
+                    "query": "select:review",
+                    "count": 1,
+                    "total_ms": 0.28
+                },
+                {
+                    "query": "select:source",
+                    "count": 1,
+                    "total_ms": 0.26
+                }
+            ],
+            "warnings": [
+                "deferral: get_risk_scores skipped 24\u00d7 (inactive tab panes)"
+            ],
+            "call_chain": [],
+            "notes": "",
+            "scenario_key": "A2_edit_target_cache_warm",
+            "classifications": [
+                "Rule5: QUERY EXPLOSION / MISSING INDEX"
+            ],
+            "trace_file": "/tmp/ce_profiler/ceprof_6a2ae2559b5825.75821098.json"
+        }
+    ]
+}
